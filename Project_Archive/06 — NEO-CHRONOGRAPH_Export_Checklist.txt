@@ -1,0 +1,38 @@
+NEO-CHRONOGRAPH — Mechanical Intelligence
+TITAN WATCH FACE DESIGN CHALLENGE 2026
+EXPORT CHECKLIST & SOURCE VERIFICATION
+==================================================
+
+Figma Project: https://www.figma.com/design/Yfwmh5FJnXPHkMVMQ07sJU
+
+EXPORTED ASSETS (c:\Watch-Face Design\Submission_Package\)
+--------------------------------------------------
+1. 01 — NEO-CHRONOGRAPH_Active_Mode.png
+   - Source Frame: 03 — Luxury Mechanical Detailing (node 11:2)
+   - Scale / Dimensions: 2x (932 x 932 px)
+
+2. 02 — NEO-CHRONOGRAPH_AOD_Final.png
+   - Source Frame: 04B — AOD Final (node 14:2)
+   - Scale / Dimensions: 2x (932 x 932 px)
+
+3. 03 — NEO-CHRONOGRAPH_Final_Presentation.png
+   - Source Frame: 05 — NEO-CHRONOGRAPH Final Presentation (node 15:2)
+   - Scale / Dimensions: 1x High-Resolution (1920 x 1080 px)
+
+4. 04 — NEO-CHRONOGRAPH_Design_Development.png
+   - Source Frame: 06 — Design Development Journey (node 15:384)
+   - Scale / Dimensions: 1x High-Resolution (1920 x 820 px)
+
+5. 05 — NEO-CHRONOGRAPH_Concept_Description.txt
+   - Competition concept description (82 words, 50-100 word target)
+
+6. 06 — NEO-CHRONOGRAPH_Export_Checklist.txt
+   - This verification manifest
+
+PRESERVED ORIGINAL FIGMA FRAMES (UNMODIFIED)
+--------------------------------------------------
+- NEO-CHRONOGRAPH — Base Dial (Phase 1, node 1:6)
+- 02 — Smart Complications (Phase 2, node 5:2)
+- 03 — Luxury Mechanical Detailing (Phase 3, node 11:2)
+- 04 — Always-On Display (AOD) (Phase 4, node 13:2)
+- 04B — AOD Final (Phase 4B, node 14:2)
